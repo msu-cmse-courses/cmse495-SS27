@@ -50,3 +50,6 @@ Here is a breakdown of the points:
 #  Post Evaluation
 
 Review the feedback from your classmates and slides. Add additional information to your storyboard and start making the first part of the video.
+## Case Studies
+
+{% include case_studies.html %}

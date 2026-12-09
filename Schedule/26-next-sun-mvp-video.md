@@ -32,3 +32,6 @@ Videos will be graded for professionalism and completeness.  Instructors will co
 - **30 pts** – Professional and engaging presentation.
 - **20 pts** – High-quality visuals and audio.
 - **10 pts** – Video submitted and shared correctly.
+## Case Studies
+
+{% include case_studies.html %}

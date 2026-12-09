@@ -44,3 +44,6 @@ The following is a simplified list of the questions and scales.  Some student's 
 
 
 [Direct Link to feedback form](https://forms.gle/frxG8AuzYdxnwc2H8)
+## Case Studies
+
+{% include case_studies.html %}

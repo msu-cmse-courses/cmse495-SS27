@@ -42,13 +42,18 @@ To get some practice, the entire class will review the first case study to give 
 
 # Group Case Studies
 
-In your individual groups, spend about 30 minutes to review the handout of the remainder of the case studies. You should have time to get through about three (3) of them (more is fine).  We don't want all groups to do the same studies so start with the case study in the table below.  Spend about 10 minutes per case study by doing the following:
+In your individual groups, spend about 30 minutes to review the case studies below. You should have time to get through about three (3) of them (more is fine). We don't want all groups to do the same studies so start with the case study in the table below. Spend about 10 minutes per case study by doing the following:
 
 - Pick someone to keep track of time
 - Pick someone to take notes
 - Pick someone to read the case study out loud and have a discussion
 - Discuss the questions at the end of the case study.
 - Focus on the question "What could be added to improve the team charter's team charter that may help avoid this type of problem?"
+
+## Case Studies
+
+{% include case_studies.html %}
+
 
 # Sharing with the class
 

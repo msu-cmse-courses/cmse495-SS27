@@ -115,6 +115,10 @@ Because project teams will be formed immediately after the deadline, late submis
 | Team formation | Tuesday |
 | Teams announced | Wednesday class |
 
+## Case Studies
+
+{% include case_studies.html %}
+
 ## Reminders
 
 - There is no single "best" project.

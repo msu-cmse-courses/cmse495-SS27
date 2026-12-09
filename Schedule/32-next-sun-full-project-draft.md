@@ -49,3 +49,6 @@ Make sure your instructions are easy to follow, your report is well-organized, a
 ### Congratulations, you are done!
 
 Now, you just need to commit and push the project changes to your project git repository.
+## Case Studies
+
+{% include case_studies.html %}

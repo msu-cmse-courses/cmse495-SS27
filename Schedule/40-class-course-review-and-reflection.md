@@ -5,30 +5,16 @@ date: '2027-04-28'
 
 
 # Course Review and Reflections
-
-
-
+Today in class we will review about the semester and try to help make the course better for future stuents.  
 
 ### Agenda for today's class (110 minutes)
 
-
-1. Course Sruveys
-2. Course Review
-
+1. Course Review
+2. Course Sruveys
 
 ----
 
-# 1. Course Surveys
-
-Please use time in class today to fill out all of the following end-of year surveys. The SPLS opens on Friday the 17th
-
-1. [Final CATME team review](http://catme.org)
-2. [Perceptions of Learning Survey](https://msu.bluera.com/msu/)
-
-
-----
-
-# 2. Course Review
+# 1. Course Review
 
 
 Today I would like you to think about ways to improve this course for students in the future. We talked about this a bit but we are looking for ideas that we can implement in the classroom, the assignments, etc to help prepare students for the open nature of the projects and help them learn and be successful.  
@@ -54,3 +40,14 @@ Share your ideas with the rest of the class.
 Finally as a class lets share our ideas and brainstorm other things we can do to make this course even better. Please record all ideas here:
 
 - [Put your ideas here](https://docs.google.com/document/d/1tYhnguKLCiwVVeqyS-woFWxG2FhtihKqGm5USqX6FBA/edit?usp=sharing)
+
+----
+
+# 2. Course Surveys
+
+Please use time in class today to fill out all of the following end-of year surveys. The SPLS opens on Friday the 17th
+
+1. [Final CATME team review](http://catme.org)
+2. [Perceptions of Learning Survey](https://msu.bluera.com/msu/)
+
+

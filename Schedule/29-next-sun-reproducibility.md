@@ -65,3 +65,6 @@ The following is a basic rubric that will be used to evaluate your submission.  
     - Demo code runs after install and seems to be working
 * (50 points) Figure Reproducibility Instructions 
     - Instructors able to follow the instructions with no confusing or missing steps.
+## Case Studies
+
+{% include case_studies.html %}

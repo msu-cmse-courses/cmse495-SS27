@@ -30,3 +30,6 @@ Videos will be graded for professionalism and completeness.  Instructors will co
  - 30 Professionalism and Presentation
  - 20 Audio / Visual Quality
  - 10 Proper Submission and Sharing
+## Case Studies
+
+{% include case_studies.html %}
