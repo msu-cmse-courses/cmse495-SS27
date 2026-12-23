@@ -8,6 +8,16 @@ layout: schedule
 
 If you have a project and are interested in being a CMSE495 community partner for **_Fall 2026_** and/or **_Spring 2027_** please reach out to the course instructor (Dr. Dirk Colbry <colbrydi@msu.edu>). For more information on becoming a project community partner please see our [Project community partner Page](./Seeking-Community_Partners)
 
+```mermaid
+flowchart LR
+    accTitle: Data Science Pipeline
+    accDescr: A four-stage data science workflow moving from collection and generation, through exploratory data analysis, cleaning and munging, to model building and analysis, and finally visualization and storytelling.
+
+    A["Collection<br/>Generation"] --> B["EDA<br/>Cleaning<br/>Munging"] --> C["Model Building<br/>Analysis"] --> D["Visualization<br/>Storytelling"]
+
+    classDef msu fill:#D9E8D5,stroke:#18453B,stroke-width:2px,color:#18453B,font-size:16px,font-family:Arial
+    class A,B,C,D msu
+```
 
 ---
 

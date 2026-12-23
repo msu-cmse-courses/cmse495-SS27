@@ -27,7 +27,17 @@ Typically our partners come from Industry, Governmental Agencies and Non-profit 
 
 Community partners will have the opportunity to work with the course instructor to develop a data science project appropriate for a team of 4-5 seniors who have completed most of their Data Science degree at MSU. These students are familiar with multiple programming languages (e.g., Python, R, MATLAB, Bash, C++) and have experience in a range of data science skills and topics, including; databases, data manipulation, statistical analysis, optimization methods, computational modeling, large scale computing, scientific visualization, and machine learning. Each member of the team will work approximately 10-15 hours a week during the 10-12 week project period (totaling 400-900 person-hours per project). Unless the community partner makes other arrangements in advance, students will use university computational resources to complete the project, and results will be shared publicly (final reports, presentations, etc.). 
 
-![Capstone project data pipeline. 1. Collection/Generation 2. Cleaning/Munging 3. Model Building / Analysis 4. Visualization/Storytelling](https://lh6.googleusercontent.com/sV_oA-H-N_72gDSifKKoaYbw-YztPhhWtbD6NGYhGmELlPPPyj7SOWh5HA0WkmpXpugkG0cb90-eiAZT8PKuCU9bbxIuqEp2sdRyv38LyP2ij6gdaYR0yrOxtJZIgbiYEg=w512)
+
+```mermaid
+flowchart LR
+    accTitle: Data Science Pipeline
+    accDescr: A four-stage data science workflow moving from collection and generation, through exploratory data analysis, cleaning and munging, to model building and analysis, and finally visualization and storytelling.
+
+    A["Collection<br/>Generation"] --> B["EDA<br/>Cleaning<br/>Munging"] --> C["Model Building<br/>Analysis"] --> D["Visualization<br/>Storytelling"]
+
+    classDef msu fill:#D9E8D5,stroke:#18453B,stroke-width:2px,color:#18453B,font-size:16px,font-family:Arial
+    class A,B,C,D msu
+```
 
 Ideal projects include each element of the data science pipeline, from data collection to presentation, as outlined above. However, projects may focus more heavily in some areas than others, depending on the community partner’s goals. Examples of the types of projects that may be appropriate include: 
 
