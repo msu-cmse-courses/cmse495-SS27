@@ -21,4 +21,4 @@ generate-case-studies:
 	python3 scripts/generate_case_studies_data.py
 
 schedule-spring:
-	python3 scripts/update_schedule.py --config-dir config --schedule-dir Schedule
+	python3 scripts/update_schedule.py --calendar config/spring_calendar.yml --schedule-dir Schedule

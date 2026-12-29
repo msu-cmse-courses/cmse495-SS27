@@ -8,7 +8,7 @@ case_studies:
   - 06_team_conflict.md
   - 06_uneven_skills_uneven_progress.md
   - 06_visit_from_the_ceo.md
-  '08':
+  08:
   - 08_best_accuracy.md
   '11':
   - 11_not_enough_training_data.md
