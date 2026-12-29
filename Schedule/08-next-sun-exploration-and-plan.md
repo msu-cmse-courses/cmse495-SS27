@@ -87,6 +87,3 @@ Reports that are repetitive, generic, or disconnected from the team's actual pro
 ## Connection to Future Milestones
 
 This report should serve as the foundation for future project work.
-## Case Studies
-
-{% include case_studies.html %}

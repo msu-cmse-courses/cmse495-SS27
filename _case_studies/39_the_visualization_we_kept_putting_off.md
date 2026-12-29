@@ -1,4 +1,6 @@
-# The Visualization We Kept Putting Off
+---
+---
+## The Visualization We Kept Putting Off
 
 A student team was developing a dashboard for a community partner that managed a fleet of trains. Early in the semester, the team showed charts, tables, and summary statistics describing maintenance records and train performance. The work was technically correct, but the instructor repeatedly suggested that the team create a custom visualization showing the data directly on a diagram of the train.
 
@@ -12,7 +14,7 @@ Only a few weeks before the final presentation, the team finally began exploring
 
 After the project ended, everyone agreed the visualization was important. The challenge was not disagreement. The challenge was recognizing the value of something before fully understanding how it would help.
 
-## Discussion Questions
+### Discussion Questions
 
 1. **Why might a team delay work that they believe is important?**
 2. **How can students recognize when they are avoiding a task because it is difficult or unfamiliar?**

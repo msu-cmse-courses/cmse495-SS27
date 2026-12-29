@@ -1,4 +1,6 @@
-# We Thought We Could Add It Later
+---
+---
+## We Thought We Could Add It Later
 
 A student team was building a software tool for analyzing scientific data. Early in the project, the instructor recommended organizing the code as a package with a well-defined API. The instructor shared examples, explained that future students would need to use and maintain the code, and repeatedly encouraged the team to discuss the design before writing too much software.
 
@@ -10,7 +12,7 @@ Several weeks later, the team finally revisited the instructor's earlier recomme
 
 The students were frustrated because they felt they had been making steady progress. The instructor was frustrated because the issue had been discussed many times. Looking back, the students realized they had mistaken familiarity with the terminology for understanding the purpose behind the recommendation.
 
-## Discussion Questions
+### Discussion Questions
 
 1. **What is the difference between recognizing a technical term and understanding why it matters?**
 2. **Why might students hesitate to ask questions about concepts they have heard before?**

@@ -121,6 +121,3 @@ The following is a basic rubric that will be used to evaluate your submission:
 # Post-Submission
 
 Review the feedback from your instructors and make necessary changes to the instructions based on the feedback.
-## Case Studies
-
-{% include case_studies.html %}

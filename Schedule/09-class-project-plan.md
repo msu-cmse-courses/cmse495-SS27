@@ -3,11 +3,7 @@ layout: schedule
 date: '2027-02-08'
 ---
 
-
-
-
 # Project Plans and Schedules
-
 
 ## Agenda (110 Minutes)
 
@@ -49,9 +45,6 @@ The following video can be reviewed to help with instructions for the peer-to-pe
     allowfullscreen
 
 ></iframe>
-
-
-
 
 ## Shout-Outs
 

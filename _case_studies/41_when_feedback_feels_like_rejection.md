@@ -1,4 +1,6 @@
-# When Feedback Feels Like Rejection
+---
+---
+## When Feedback Feels Like Rejection
 
 A student team had spent several weeks preparing a major project deliverable and was proud of the result. During a review meeting, the instructor provided detailed feedback and explained that an important part of the deliverable did not meet the project's requirements. The instructor emphasized that much of the work was high quality, but the team would need to revise their approach.
 
@@ -8,7 +10,7 @@ Eventually, the student shut down, stopped participating in the discussion, and 
 
 The project ultimately succeeded, but trust between the student and instructor was damaged. Both left the conversation convinced that the other person was not listening.
 
-## Discussion Questions
+### Discussion Questions
 
 1. **Why might a student react emotionally to feedback that was intended to be constructive?**
 2. **What signals might indicate that a disagreement is becoming personal rather than remaining focused on the work?**

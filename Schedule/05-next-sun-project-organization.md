@@ -141,6 +141,4 @@ The following is an approximate rubric that will be used as a guild for evaluati
 ## Post-Evaluation
 
 Review feedback from instructors and ensure that any requested changes are made.
-## Case Studies
-
-{% include case_studies.html %}
+    

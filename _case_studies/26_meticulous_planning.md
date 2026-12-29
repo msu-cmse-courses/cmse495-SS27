@@ -1,4 +1,6 @@
-# Meticulous Planning
+---
+---
+## Meticulous Planning
 
 A student team was assigned a semester-long data science project with a community partner. The team was on top of the course milestones, completing some of them early and even taking breaks to celebrate their progress. They had strong communication, divided assigned tasks fairly, and supported each other throughout the semester.
 
@@ -6,7 +8,7 @@ However, the team treated the course milestones as their primary roadmap and did
 
 As the semester neared its end, they found themselves short on time. Despite their strong collaboration and steady progress, the final product felt rushed. The community partner received a working solution, but the team knew it could have been more impactful with better planning. They had done everything "right" on paper, but hadn't taken full ownership of the project timeline.
 
-## Discussion Questions
+### Discussion Questions
 
 1. **Why isn't following course milestones enough to ensure a successful project outcome?**
 2. **What could this team have done differently to plan ahead while still using the milestones as a guide?**

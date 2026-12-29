@@ -100,7 +100,3 @@ The file storyboard slides and script will be graded on good effort attempt to f
 # Post Evaluation
 
 Review the feedback from your classmates and slides. Add additional information to your storyboard and finish making the video.
-
-## Case Studies
-
-{% include case_studies.html %}

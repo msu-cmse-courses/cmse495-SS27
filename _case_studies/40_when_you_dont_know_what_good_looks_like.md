@@ -1,4 +1,6 @@
-# When You Don't Know What "Good" Looks Like
+---
+---
+## When You Don't Know What "Good" Looks Like
 
 A student team was working on a semester-long project and regularly used generative AI to help create code, documentation, reports, and presentations. The team understood that AI could make mistakes, so they reviewed its output before including it in their project.
 
@@ -10,7 +12,7 @@ The students were surprised by this feedback. They had reviewed the AI-generated
 
 The students faced a difficult question. If they lacked the experience to recognize code bloat, repetitive writing, unnecessary analysis, or overly complicated solutions, how could they reliably evaluate the output produced by generative AI? More importantly, how could they tell the difference between a sophisticated solution and one that merely looked sophisticated?
 
-## Discussion Questions
+### Discussion Questions
 
 1. **Why might a student mistake longer reports or more complex code for higher-quality work?**
 2. **What signs might indicate that a report contains unnecessary content or "fluff"?**

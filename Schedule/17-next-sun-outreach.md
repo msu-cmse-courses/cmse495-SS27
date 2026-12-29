@@ -72,6 +72,3 @@ Grade Distribution:
 # Post Evaluation
 
 If final approval has been given, your team slides will be posted in the hall outside of the CMSE main office and the blog post will be edited/added to the CMSE495 website. Links to the blog post will be also be posted to the [CMSE495 Linked-in group](https://www.linkedin.com/groups/14467768/).
-## Case Studies
-
-{% include case_studies.html %}

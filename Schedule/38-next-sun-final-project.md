@@ -158,6 +158,3 @@ Please also see rubrics from previous milestone assignments for other details.  
 -----
 
 ### Congratulations, you are done!
-## Case Studies
-
-{% include case_studies.html %}

@@ -1,13 +1,10 @@
-name: cmse-course-template
+name: /Users/colbrydi/REPOS/VIP_website/envs
 channels:
   - conda-forge
 dependencies:
-  - make
-  - python=3.11
-  - pyyaml
-  - jupyterlab
-  - ruby=3.2
   - cmake
   - compilers
+  - make
+  - ruby=3.2
   - imagemagick
-prefix: ./envs
+prefix: /Users/colbrydi/REPOS/VIP_website/envs
