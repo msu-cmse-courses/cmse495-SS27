@@ -1,6 +1,7 @@
 ---
 layout: schedule
 date: 2027-04-18
+published: false
 ---
 
 # MILESTONE Final Videos and Presentation Plan
