@@ -18,6 +18,8 @@ case_studies_by_day = defaultdict(list)
 
 for md_file in sorted(case_studies_dir.glob("*.md")):
     filename = md_file.name
+    if filename == "index.md":
+        continue
     # Extract day number (e.g., "06" from "06_data_not_available.md")
     day = filename.split("_")[0]
     case_studies_by_day[day].append(filename)
