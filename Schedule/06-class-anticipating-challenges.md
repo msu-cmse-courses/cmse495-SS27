@@ -38,7 +38,7 @@ For this exercise your groups will review one of the case studies in the followi
 
 To get some practice, the entire class will review the first case study to give you an idea what you should be doing.  challenges 
 
-# Group Case Studies
+## Group Case Studies
 
 In your individual groups, spend about 30 minutes to review the case studies below. You should have time to get through about three (3) of them (more is fine). We don't want all groups to do the same studies so start with the case study in the table below. Spend about 10 minutes per case study by doing the following:
 
@@ -48,7 +48,7 @@ In your individual groups, spend about 30 minutes to review the case studies bel
 - Discuss the questions at the end of the case study.
 - Focus on the question "What could be added to improve the team charter's team charter that may help avoid this type of problem?"
 
-# Sharing with the class
+## Sharing with the class
 
 The instructor will have groups share what they learned with the class.  The important outcome will be ideas you think are good to add to the team charter to help anticipate challenges that may occur throughout the semester. 
 

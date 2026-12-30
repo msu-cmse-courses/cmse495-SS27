@@ -1,39 +1,26 @@
 case_studies:
-  '02':
-  - 02_micromanaged_and_misaligned.md
-  '05':
-  - 05_data_overload.md
   '06':
   - 06_data_not_available.md
+  - 06_jargon_leads_astray.md
+  - 06_meticulous_planning.md
+  - 06_micromanaged_and_misaligned.md
   - 06_team_conflict.md
   - 06_uneven_skills_uneven_progress.md
-  - 06_visit_from_the_ceo.md
-  08:
-  - 08_best_accuracy.md
-  '11':
-  - 11_not_enough_training_data.md
-  '14':
-  - 14_working_alone.md
-  '17':
-  - 17_nda_delays_and_data_drought.md
-  '20':
-  - 20_divergent_paths_model_selection.md
-  '23':
-  - 23_tool_or_platform_failure.md
-  '26':
-  - 26_meticulous_planning.md
-  '29':
-  - 29_jargon_leads_astray.md
-  '32':
-  - 32_doing_the_job_assigned.md
-  '35':
-  - 35_missing_individual_deliverables.md
-  '38':
-  - 38_professionalism_means_different_things.md
-  '39':
-  - 39_the_visualization_we_kept_putting_off.md
-  '40':
-  - 40_when_you_dont_know_what_good_looks_like.md
-  '41':
-  - 41_we_thought_we_could_add_it_later.md
-  - 41_when_feedback_feels_like_rejection.md
+  - 06_working_alone.md
+  09:
+  - 09_nda_delays_and_data_drought.md
+  - 09_the_visualization_we_kept_putting_off.md
+  '12':
+  - 12_when_feedback_feels_like_rejection.md
+  '15':
+  - 15_professionalism_means_different_things.md
+  '18':
+  - 18_data_overload.md
+  '21':
+  - 21_we_thought_we_could_add_it_later.md
+  '24':
+  - 24_divergent_paths_model_selection.md
+  '27':
+  - 27_when_you_dont_know_what_good_looks_like.md
+  '30':
+  - 30_visit_from_the_ceo.md

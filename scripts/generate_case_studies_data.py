@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate _data/case_studies.yml from files in _case_studies/
+Generate _data/case_studies.yml from files in Case_Studies/
 Groups case study files by their day number prefix (e.g., 06_*.md → day 06)
 """
 
@@ -10,7 +10,7 @@ from collections import defaultdict
 import yaml
 
 # Paths
-case_studies_dir = Path(__file__).parent.parent / "_case_studies"
+case_studies_dir = Path(__file__).parent.parent / "Case_Studies"
 output_file = Path(__file__).parent.parent / "_data" / "case_studies.yml"
 
 # Scan for markdown files and group by day prefix
