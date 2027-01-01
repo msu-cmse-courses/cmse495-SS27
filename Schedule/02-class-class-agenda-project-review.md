@@ -1,6 +1,6 @@
 ---
 layout: schedule
-published: false
+published: true
 date: '2027-01-22'
 ---
 

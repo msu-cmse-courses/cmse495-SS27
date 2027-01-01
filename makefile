@@ -1,7 +1,7 @@
 PORT := 4440
 
 
-serve: .envs
+serve: 
 	@if lsof -i :$(PORT) >/dev/null 2>&1; then \
 		echo ""; \
 		echo "Jekyll may already be running."; \

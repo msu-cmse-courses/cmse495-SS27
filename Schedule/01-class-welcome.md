@@ -1,7 +1,7 @@
 ---
 layout: schedule
 TODO: Update Slides to Include Projects (two places)
-published: false
+published: true
 date: '2027-01-20'
 ---
 

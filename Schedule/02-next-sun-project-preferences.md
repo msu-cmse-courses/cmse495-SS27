@@ -3,7 +3,7 @@ layout: schedule
 TODO:
 - Add Link for Teams Channel
 - Add Link to project survey
-published: false
+published: true
 date: '2027-01-24'
 ---
 
