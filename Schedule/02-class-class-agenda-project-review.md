@@ -1,43 +1,25 @@
 ---
 layout: schedule
-date: '2027-01-22'
+date: '2026-09-03'
+published: false
 ---
 
-
-
 # Project Selection Workshop
-
 Today is dedicated to working on the **Project Preferences Milestone** and asking questions about project opportunities before submitting your preferences.
 
-**Important:** All milestone instructions, deadlines, worksheets, and survey links are available on the milestone page.
-
+**Important:** All milestone instructions, deadlines, worksheets, and survey links are available on the milestone page in the course website Guide.
 ## Agenda (110 Minutes)
 
-- (10 minutes) Announcements and milestone reminders
-- (20 minutes) Tech Talk: Bias, Assumptions, and Professional Decision Making
-- (20 minutes) Individual project review and worksheet time
-- (30 minutes) Project questions and instructor Q&A
-- (25 minutes) Continue project evaluation and preference preparation
-- (5 minutes) Wrap-up
+- (5 minutes) Group formation and Agenda Review
+- (30 minutes) Start filling out your individual [Project Goal Reflection](../Guide/Project_Goal_Reflection) (This is a Think/Pair/Share activity)\*
+- (30 minutes) Start filling out your individual [Project Selection Matrix](../Guide/Project_Selection_Matrix) (This is a Think/Pair/Share activity)\*
+- (30 minutes) Start at least one [Project_Detailed_Review](../Guide/Project_Detailed_Review) for a project you think will be included in your as a top selection. (This is a Think Pair Share activity)\*
+- (15 minutes) Use Remaining time for instructors to answer individual or group questions about projects. 
+## Daily Check-in
 
-## Tech Talk
-
-### Bias, Assumptions, and Professional Decision Making
-
-Throughout your career you will make important decisions with incomplete information.
-
-Today we will discuss:
-
-- Evidence vs. assumptions
-- Common sources of bias
-- Personal goals and decision making
-- Using selection matrices to evaluate alternatives
-- Making professional decisions under uncertainty
-
+[Daily Check-in form](../Guide/11-Daily_Check_In)
 ## Project Preferences Milestone
 
 - [Link to your first milestone](./02-next-sun-project-preferences.md)
 
-## Daily Check-in
-
-[Daily Check-in form](../Guide/Daily_Check_In)
+\* For Think/Pair/Share activities we will split the time into 10 minute segments. Students work individually for the first 10 minutes,  they then discuss the activity in their groups for 10 minutes and then we discuss the activity as a class for the next 10 minutes.  Use the time effectively and focus on getting as much work on the assignment as you can. 

@@ -1,8 +1,11 @@
 ---
 layout: schedule
-date: '2027-01-24'
+date: '2026-09-06'
+TODO:
+- Add Link for Teams Channel
+- Add Link to project survey
+published: false
 ---
-
 
 
 # MILESTONE Project Preferences
@@ -16,7 +19,7 @@ date: '2027-01-24'
 During the first week of class, you will review project opportunities and submit your project preferences. The information collected in this assignment will be used by the instructors to form project teams.
 
 - [Link to Microsoft Teams]
-- [Link to Project Survey](https://forms.cloud.microsoft/r/yjb0Axfbb3)
+- [Link to Project Survey]()
 
 Team formation is a balancing process that considers:
 
@@ -44,7 +47,7 @@ Before evaluating projects, consider what you hope to gain from your capstone ex
 
 To help with this process, review and complete:
 
-- `Project_Goal_Reflection.md`
+- [Project_Goal_Reflection](Project_Goal_Reflection)
 
 This worksheet is intended to help you identify your goals, priorities, interests, and constraints before evaluating project opportunities.
 
@@ -66,8 +69,8 @@ Use the project descriptions and any information gathered through class discussi
 
 To help organize your evaluation process, complete the following worksheets:
 
-- `Project_Selection_Matrix.md`
-- `Final_Project_Review.md`
+- [Project_Selection_Matrix](Project_Selection_Matrix)
+- [Project_Detailed_Review](Project_Detailed_Review)
 
 These worksheets are designed to help you organize your thoughts, compare opportunities, record questions, and develop project preferences. While these documents will not be graded, students are expected to thoughtfully engage with the process as part of preparing their project preferences.
 

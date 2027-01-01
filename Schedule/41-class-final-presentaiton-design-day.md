@@ -1,6 +1,7 @@
 ---
 layout: schedule
 date: '2027-04-30'
+published: false
 ---
 # CMSE 495 Project Showcase
 ### Part of Michigan State University (MSU) Engineering Design Day

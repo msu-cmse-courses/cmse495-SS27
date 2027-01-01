@@ -1,7 +1,9 @@
 ---
 layout: schedule
-date: '2027-02-28'
+date: '2026-11-01'
+published: false
 ---
+
 
 # MILESTONE Project Media Outreach
 

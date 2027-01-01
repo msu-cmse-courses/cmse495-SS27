@@ -2,7 +2,7 @@
 """Mark every Schedule Markdown page as unpublished.
 
 Run without --apply to preview the pages that would change. With --apply, this
-script updates valid YAML front matter in every Markdown file under Schedule/.
+script updates or adds YAML front matter in each Markdown file in Schedule/.
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ import yaml
 
 
 FRONT_MATTER_DELIMITER = "---"
-PUBLICATION_PATTERN = re.compile(r"^(\s*(?:publish|published)\s*:\s*).*$", re.MULTILINE)
+PUBLICATION_PATTERN = re.compile(r"^(?:publish|published)[ \t]*:[^\n]*$", re.MULTILINE)
 
 
 @dataclass(frozen=True)
@@ -29,13 +29,13 @@ class PublicationUpdate:
 
 
 def updated_content(path: Path) -> str:
-    """Return page content with every publication field set to false."""
+    """Return page content with a single published: false field."""
 
     content = path.read_text(encoding="utf-8")
     lines = content.splitlines(keepends=True)
 
     if not lines or lines[0].strip() != FRONT_MATTER_DELIMITER:
-        raise ValueError("missing YAML front matter")
+        return "---\npublished: false\n---\n" + content
 
     closing_index = next(
         (index for index, line in enumerate(lines[1:], start=1) if line.strip() == FRONT_MATTER_DELIMITER),
@@ -45,14 +45,34 @@ def updated_content(path: Path) -> str:
         raise ValueError("front matter is missing its closing delimiter")
 
     front_matter = "".join(lines[1:closing_index])
-    parsed = yaml.safe_load(front_matter) or {}
+    parsed = yaml.safe_load(front_matter)
+    if parsed is None:
+        parsed = {}
     if not isinstance(parsed, dict):
         raise ValueError("front matter must be a YAML mapping")
 
-    updated_front_matter, replacements = PUBLICATION_PATTERN.subn(r"\1false", front_matter)
-    if replacements == 0:
+    found = False
+
+    def replace_publication(_match: re.Match[str]) -> str:
+        nonlocal found
+        if found:
+            return ""
+        found = True
+        return "published: false"
+
+    updated_front_matter = PUBLICATION_PATTERN.sub(replace_publication, front_matter)
+    if not found:
         updated_front_matter += "" if updated_front_matter.endswith("\n") else "\n"
         updated_front_matter += "published: false\n"
+
+    try:
+        updated_data = yaml.safe_load(updated_front_matter)
+    except yaml.YAMLError as error:
+        raise ValueError("publication fields use unsupported YAML formatting") from error
+    expected_data = {key: value for key, value in parsed.items() if key not in {"publish", "published"}}
+    expected_data["published"] = False
+    if updated_data != expected_data or updated_data.get("published") is not False:
+        raise ValueError("publication fields use unsupported YAML formatting")
 
     return "".join([lines[0], updated_front_matter, *lines[closing_index:]])
 
