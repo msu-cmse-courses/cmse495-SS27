@@ -7,10 +7,17 @@ favicon: /assets/img/favicon.ico
 baseurl: /cmse495-SS27
 schedule_make_target: schedule-spring
 permalink: /:year/:month/:day/:title
+
 # Unlisted top-level folders and standalone page filename stems remain available
 # by URL but are omitted from the primary navigation and site search.
 section_visibility:
   Instructors: unlisted
+  Case_Studies: unlisted
+defaults:
+  - scope:
+      path: Case_Studies
+    values:
+      order: 1
 exclude:
   - envs/
   - .bundle/

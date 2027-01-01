@@ -1,8 +1,9 @@
 ---
 layout: schedule
-date: '2026-10-06'
 published: false
+date: '2027-02-12'
 ---
+
 
 
 
@@ -36,9 +37,3 @@ NOTE: Again, I realize we are using a lot of jargon. This is normal when you sta
 ---
 
 [Link to SCHOLAR Repository](https://gitlab.msu.edu/CMSE/SCHOLAR)
-
-
-      Cell In[1], line 1
-        |
-        ^
-    SyntaxError: invalid syntax

@@ -1,16 +1,16 @@
 ---
 layout: schedule
-date: '2026-09-06'
 TODO:
 - Add Link for Teams Channel
 - Add Link to project survey
 published: false
+date: '2027-01-24'
 ---
 
 
 # MILESTONE Project Preferences
 
-> **📅 ONE-TIME DEADLINE EXTENSION**
+> ** ONE-TIME DEADLINE EXTENSION**
 >
 > CMSE 495 milestones are normally due on **Sunday evenings**. However, because project teams will be formed by instructions on Tuesday, this milestone may be submitted until **Monday at 11:59 PM** without penalty.
 >
@@ -117,6 +117,7 @@ Because project teams will be formed immediately after the deadline, late submis
 | Preference survey due | Monday, January XX |
 | Team formation | Tuesday |
 | Teams announced | Wednesday class |
+
 
 ## Reminders
 

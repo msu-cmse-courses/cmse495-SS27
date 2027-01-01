@@ -1,258 +1,378 @@
-- date: '2026-09-01'
-  week_start: '2026-08-31'
+- date: '2027-01-18'
+  week_start: '2027-01-18'
+  title: Martin Luther King Jr. Day - University Closed
+  url: null
+  event_type: non_class
+  day_id: null
+- date: '2027-01-20'
+  week_start: '2027-01-18'
   title: Welcome
-  url: /Schedule/01-class-welcome
+  url: null
   event_type: class
   day_id: Day01
-- date: '2026-09-03'
-  week_start: '2026-08-31'
+- date: '2027-01-22'
+  week_start: '2027-01-18'
   title: Project Selection Workshop
-  url: /Schedule/02-class-class-agenda-project-review
+  url: null
   event_type: class
   day_id: Day02
-- date: '2026-09-06'
-  week_start: '2026-08-31'
+- date: '2027-01-24'
+  week_start: '2027-01-18'
   title: MILESTONE Project Preferences
-  url: /Schedule/02-next-sun-project-preferences
+  url: null
   event_type: next
   day_id: Day02
-- date: '2026-09-07'
-  week_start: '2026-09-07'
-  title: Labor Day - University Closed
-  url: null
-  event_type: non_class
-  day_id: null
-- date: '2026-09-08'
-  week_start: '2026-09-07'
+- date: '2027-01-25'
+  week_start: '2027-01-25'
   title: CYBERAMBASSADORS First Contact
-  url: /Schedule/03-class-cyberambassadors-first-contact
+  url: null
   event_type: class
   day_id: Day03
-- date: '2026-09-10'
-  week_start: '2026-09-07'
+- date: '2027-01-27'
+  week_start: '2027-01-25'
   title: CYBERAMBASSADORS Teaming Up
-  url: /Schedule/04-class-cyberambassadors-teaming-up
+  url: null
   event_type: class
   day_id: Day04
-- date: '2026-09-15'
-  week_start: '2026-09-14'
+- date: '2027-01-29'
+  week_start: '2027-01-25'
   title: Team Meeting
-  url: /Schedule/05-class-team-meeting
+  url: null
   event_type: class
   day_id: Day05
-- date: '2026-09-17'
-  week_start: '2026-09-14'
+- date: '2027-01-31'
+  week_start: '2027-01-25'
+  title: MILESTONE Project File Organization
+  url: null
+  event_type: next
+  day_id: Day05
+- date: '2027-02-01'
+  week_start: '2027-02-01'
   title: Anticipating Challenges
-  url: /Schedule/06-class-anticipating-challenges
+  url: null
   event_type: class
   day_id: Day06
-- date: '2026-09-20'
-  week_start: '2026-09-14'
-  title: MILESTONE Project File Organization
-  url: /Schedule/05-next-sun-project-organization
-  event_type: next
-  day_id: Day05
-- date: '2026-09-22'
-  week_start: '2026-09-21'
+- date: '2027-02-03'
+  week_start: '2027-02-01'
   title: CYBERAMBASSADORS Speaking Up
-  url: /Schedule/07-class-cyberambassadors-speaking-up
+  url: null
   event_type: class
   day_id: Day07
-- date: '2026-09-24'
-  week_start: '2026-09-21'
+- date: '2027-02-05'
+  week_start: '2027-02-01'
   title: SCHOLAR Tutorial Review
-  url: /Schedule/08-class-scholar-review
+  url: null
   event_type: class
   day_id: Day08
-- date: '2026-09-27'
-  week_start: '2026-09-21'
+- date: '2027-02-07'
+  week_start: '2027-02-01'
   title: MILESTONE Project Exploration and Plan
-  url: /Schedule/08-next-sun-exploration-and-plan
+  url: null
   event_type: next
   day_id: Day08
-- date: '2026-09-29'
-  week_start: '2026-09-28'
+- date: '2027-02-08'
+  week_start: '2027-02-08'
   title: Project Plans and Schedules
-  url: /Schedule/09-class-project-plan
+  url: null
   event_type: class
   day_id: Day09
-- date: '2026-10-01'
-  week_start: '2026-09-28'
+- date: '2027-02-10'
+  week_start: '2027-02-08'
   title: CYBERAMBASSADORS Let's Talk
-  url: /Schedule/10-class-cyberambassadors-lets-talk
+  url: null
   event_type: class
   day_id: Day10
-- date: '2026-10-06'
-  week_start: '2026-10-05'
+- date: '2027-02-12'
+  week_start: '2027-02-08'
   title: SCHOLARS Pull Request
-  url: /Schedule/11-class-scholar-pull-request
+  url: null
   event_type: class
   day_id: Day11
-- date: '2026-10-08'
-  week_start: '2026-10-05'
+- date: '2027-02-14'
+  week_start: '2027-02-08'
+  title: MILESTONE Project Intro Video Storyboard
+  url: null
+  event_type: next
+  day_id: Day11
+- date: '2027-02-15'
+  week_start: '2027-02-15'
   title: Proposal Presentation Storyboard Review
-  url: /Schedule/12-class-inicial-storyboard-review
+  url: null
   event_type: class
   day_id: Day12
-- date: '2026-10-11'
-  week_start: '2026-10-05'
-  title: MILESTONE Project Intro Video Storyboard
-  url: /Schedule/11-next-sun-plan-video-storyboard
-  event_type: next
-  day_id: Day11
-- date: '2026-10-13'
-  week_start: '2026-10-12'
+- date: '2027-02-17'
+  week_start: '2027-02-15'
   title: Community Engaged Learning - Core Concepts
-  url: /Schedule/13-class-community-engaged-learning
+  url: null
   event_type: class
   day_id: Day13
-- date: '2026-10-15'
-  week_start: '2026-10-12'
+- date: '2027-02-19'
+  week_start: '2027-02-15'
   title: SCHOLARS Pull Request
-  url: /Schedule/14-class-scholar-pull-request
+  url: null
   event_type: class
   day_id: Day14
-- date: '2026-10-18'
-  week_start: '2026-10-12'
+- date: '2027-02-21'
+  week_start: '2027-02-15'
   title: MILESTONE Project Intro Video
-  url: /Schedule/14-next-sun-plan-video
+  url: null
   event_type: next
   day_id: Day14
-- date: '2026-10-20'
-  week_start: '2026-10-19'
+- date: '2027-02-22'
+  week_start: '2027-02-22'
   title: Intro Video Reviews
-  url: /Schedule/15-class-intro-video
+  url: null
   event_type: class
   day_id: Day15
-- date: '2026-10-22'
-  week_start: '2026-10-19'
+- date: '2027-02-24'
+  week_start: '2027-02-22'
   title: CYBERAMBASSADORS Leveling up
-  url: /Schedule/16-class-cyberambassadors-leveling-up
+  url: null
   event_type: class
   day_id: Day16
-- date: '2026-10-26'
-  week_start: '2026-10-26'
-  title: Fall Break
-  url: null
-  event_type: non_class
-  day_id: null
-- date: '2026-10-27'
-  week_start: '2026-10-26'
-  title: Fall Break
-  url: null
-  event_type: non_class
-  day_id: null
-- date: '2026-10-29'
-  week_start: '2026-10-26'
+- date: '2027-02-26'
+  week_start: '2027-02-22'
   title: SCHOLAR Cleaning
-  url: /Schedule/17-class-scholar-presentations
+  url: null
   event_type: class
   day_id: Day17
-- date: '2026-11-01'
-  week_start: '2026-10-26'
+- date: '2027-02-28'
+  week_start: '2027-02-22'
   title: MILESTONE Project Media Outreach
-  url: /Schedule/17-next-sun-outreach
+  url: null
   event_type: next
   day_id: Day17
-- date: '2026-11-03'
-  week_start: '2026-11-02'
+- date: '2027-03-01'
+  week_start: '2027-03-01'
   title: Outreach Review
-  url: /Schedule/18-class-outreach-review
+  url: null
   event_type: class
   day_id: Day18
-- date: '2026-11-05'
-  week_start: '2026-11-02'
+- date: '2027-03-03'
+  week_start: '2027-03-01'
   title: CYBERAMBASSADORS It's Complicated
-  url: /Schedule/19-class-cyberambassadors-its-complicated
+  url: null
   event_type: class
   day_id: Day19
-- date: '2026-11-10'
-  week_start: '2026-11-09'
+- date: '2027-03-05'
+  week_start: '2027-03-01'
   title: SCHOLAR Selection Matrix
-  url: /Schedule/20-class-scholar-selection-matrix
+  url: null
   event_type: class
   day_id: Day20
-- date: '2026-11-12'
-  week_start: '2026-11-09'
-  title: Project Co-Work
-  url: /Schedule/21-class-project-cowork-4
-  event_type: class
-  day_id: Day21
-- date: '2026-11-15'
-  week_start: '2026-11-09'
+- date: '2027-03-07'
+  week_start: '2027-03-01'
   title: Nothing Due
   url: null
   event_type: next
   day_id: Day20
-- date: '2026-11-17'
-  week_start: '2026-11-16'
-  title: CYBERAMBASSADORS Leading the Team
-  url: /Schedule/22-class-cyberambassadors-leading-the-team
-  event_type: class
-  day_id: Day22
-- date: '2026-11-19'
-  week_start: '2026-11-16'
+- date: '2027-03-08'
+  week_start: '2027-03-08'
+  title: Spring Break
+  url: null
+  event_type: non_class
+  day_id: null
+- date: '2027-03-09'
+  week_start: '2027-03-08'
+  title: Spring Break
+  url: null
+  event_type: non_class
+  day_id: null
+- date: '2027-03-10'
+  week_start: '2027-03-08'
+  title: Spring Break
+  url: null
+  event_type: non_class
+  day_id: null
+- date: '2027-03-11'
+  week_start: '2027-03-08'
+  title: Spring Break
+  url: null
+  event_type: non_class
+  day_id: null
+- date: '2027-03-12'
+  week_start: '2027-03-08'
+  title: Spring Break
+  url: null
+  event_type: non_class
+  day_id: null
+- date: '2027-03-14'
+  week_start: '2027-03-08'
   title: Nothing Due
   url: null
   event_type: plus
   day_id: Day20
-- date: '2026-11-19'
-  week_start: '2026-11-16'
+- date: '2027-03-15'
+  week_start: '2027-03-15'
+  title: Project Co-Work
+  url: null
+  event_type: class
+  day_id: Day21
+- date: '2027-03-17'
+  week_start: '2027-03-15'
+  title: CYBERAMBASSADORS Leading the Team
+  url: null
+  event_type: class
+  day_id: Day22
+- date: '2027-03-19'
+  week_start: '2027-03-15'
   title: SCHOLAR Tutorial Selection
-  url: /Schedule/23-class-scholar-tutorial-selection
+  url: null
   event_type: class
   day_id: Day23
-- date: '2026-11-22'
-  week_start: '2026-11-16'
+- date: '2027-03-21'
+  week_start: '2027-03-15'
   title: MILESTONE Install Instructions - Project Reproducibility
-  url: /Schedule/23-next-sun-install-instructions
+  url: null
   event_type: next
   day_id: Day23
-- date: '2026-11-24'
-  week_start: '2026-11-23'
+- date: '2027-03-22'
+  week_start: '2027-03-22'
   title: Install Instruction Review
-  url: /Schedule/24-class-install-instruction-review
+  url: null
   event_type: class
   day_id: Day24
-- date: '2026-11-26'
-  week_start: '2026-11-23'
-  title: Thanksgiving Break - University Closed
-  url: null
-  event_type: non_class
-  day_id: null
-- date: '2026-11-27'
-  week_start: '2026-11-23'
-  title: Thanksgiving Break - University Closed
-  url: null
-  event_type: non_class
-  day_id: null
-- date: '2026-12-01'
-  week_start: '2026-11-30'
+- date: '2027-03-24'
+  week_start: '2027-03-22'
   title: CYBERAMBASSADORS Leading the Change
-  url: /Schedule/25-class-cyberambassadors-leading-the-change
+  url: null
   event_type: class
   day_id: Day25
-- date: '2026-12-03'
-  week_start: '2026-11-30'
+- date: '2027-03-26'
+  week_start: '2027-03-22'
   title: SCHOLAR Work on Tutorials
-  url: /Schedule/26-class-scholar-tutorial-writing
+  url: null
   event_type: class
   day_id: Day26
-- date: '2026-12-06'
-  week_start: '2026-11-30'
+- date: '2027-03-28'
+  week_start: '2027-03-22'
   title: MILESTONE Minimum Viable Project Video
-  url: /Schedule/26-next-sun-mvp-video
+  url: null
   event_type: next
   day_id: Day26
-- date: '2026-12-08'
-  week_start: '2026-12-07'
+- date: '2027-03-29'
+  week_start: '2027-03-29'
   title: Minimum Viable Product Demo Presentations
-  url: /Schedule/27-class-mvp-presentations
+  url: null
   event_type: class
   day_id: Day27
-- date: '2026-12-10'
-  week_start: '2026-12-07'
+- date: '2027-03-31'
+  week_start: '2027-03-29'
   title: Project Co-Work
-  url: /Schedule/28-class-project-cowork
+  url: null
   event_type: class
   day_id: Day28
+- date: '2027-04-02'
+  week_start: '2027-03-29'
+  title: SCHOLAR Work on Tutorials
+  url: null
+  event_type: class
+  day_id: Day29
+- date: '2027-04-04'
+  week_start: '2027-03-29'
+  title: MILESTONE Reproducibility
+  url: null
+  event_type: next
+  day_id: Day29
+- date: '2027-04-05'
+  week_start: '2027-04-05'
+  title: Figure Reproducibility
+  url: null
+  event_type: class
+  day_id: Day30
+- date: '2027-04-07'
+  week_start: '2027-04-05'
+  title: CYBERAMBASSADORS Leading with Principles
+  url: null
+  event_type: class
+  day_id: Day31
+- date: '2027-04-09'
+  week_start: '2027-04-05'
+  title: SCHOLAR Deep Tutorial Review
+  url: null
+  event_type: class
+  day_id: Day32
+- date: '2027-04-11'
+  week_start: '2027-04-05'
+  title: MILESTONE Project Draft
+  url: null
+  event_type: next
+  day_id: Day32
+- date: '2027-04-12'
+  week_start: '2027-04-12'
+  title: Full Project Review
+  url: null
+  event_type: class
+  day_id: Day33
+- date: '2027-04-14'
+  week_start: '2027-04-12'
+  title: Project Co-Work
+  url: null
+  event_type: class
+  day_id: Day34
+- date: '2027-04-16'
+  week_start: '2027-04-12'
+  title: SCHOLAR Tutorial Presentations
+  url: null
+  event_type: class
+  day_id: Day35
+- date: '2027-04-18'
+  week_start: '2027-04-12'
+  title: MILESTONE Final Videos and Presentation Plan
+  url: null
+  event_type: next
+  day_id: Day35
+- date: '2027-04-19'
+  week_start: '2027-04-19'
+  title: Review Presentation Plan
+  url: null
+  event_type: class
+  day_id: Day36
+- date: '2027-04-21'
+  week_start: '2027-04-19'
+  title: Project Co-Work
+  url: null
+  event_type: class
+  day_id: Day37
+- date: '2027-04-23'
+  week_start: '2027-04-19'
+  title: Showcase Practice
+  url: null
+  event_type: class
+  day_id: Day38
+- date: '2027-04-25'
+  week_start: '2027-04-19'
+  title: MILESTONE Final Project and Video
+  url: null
+  event_type: next
+  day_id: Day38
+- date: '2027-04-26'
+  week_start: '2027-04-26'
+  title: Final Video Reviews
+  url: null
+  event_type: class
+  day_id: Day39
+- date: '2027-04-28'
+  week_start: '2027-04-26'
+  title: Course Review and Reflections
+  url: null
+  event_type: class
+  day_id: Day40
+- date: '2027-04-30'
+  week_start: '2027-04-26'
+  title: CMSE 495 Project Showcase
+  url: null
+  event_type: class
+  day_id: Day41
+- date: '2027-05-02'
+  week_start: '2027-04-26'
+  title: Final Extended Deadline
+  url: null
+  event_type: next
+  day_id: Day41
+- date: '2027-05-05'
+  week_start: '2027-05-03'
+  title: MILESTONE Final Reflection
+  url: null
+  event_type: plus
+  day_id: Day41

@@ -1,8 +1,9 @@
 ---
 layout: schedule
-date: '2026-09-20'
 published: false
+date: '2027-01-31'
 ---
+
 
 
 
@@ -143,3 +144,4 @@ The following is an approximate rubric that will be used as a guild for evaluati
 ## Post-Evaluation
 
 Review feedback from instructors and ensure that any requested changes are made.
+    

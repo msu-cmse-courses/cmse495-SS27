@@ -1,9 +1,10 @@
 ---
 layout: schedule
-date: '2026-09-01'
 TODO: Update Slides to Include Projects (two places)
 published: false
+date: '2027-01-20'
 ---
+
 
 # Welcome
 

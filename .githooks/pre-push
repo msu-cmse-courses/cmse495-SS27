@@ -27,3 +27,22 @@ if ! git diff --quiet -- _data/schedule.yml _data/schedule_warnings.yml course_c
 fi
 
 echo "[pre-push] Schedule files are up to date."
+
+echo "[pre-push] Generating case studies data..."
+
+if ! python3 scripts/generate_case_studies_data.py >/dev/null; then
+  echo "[pre-push] Case studies generation failed."
+  echo "Run 'python3 scripts/generate_case_studies_data.py' manually, fix errors, then push again."
+  exit 1
+fi
+
+if ! git diff --quiet -- _data/case_studies.yml; then
+  echo "[pre-push] Case studies data changed after regeneration."
+  echo "Commit this file before pushing:"
+  git --no-pager diff --name-only -- _data/case_studies.yml
+  echo "Then run push again."
+  exit 1
+fi
+
+echo "[pre-push] Case studies data is up to date."
+

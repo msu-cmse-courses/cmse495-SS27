@@ -310,7 +310,7 @@ PLATFORMS
 
 DEPENDENCIES
   github-pages
-  jekyll-theme-minimal
+  jekyll-feed
   webrick (~> 1.8)
 
 BUNDLED WITH

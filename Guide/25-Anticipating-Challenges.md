@@ -248,3 +248,53 @@ The students faced a difficult question. If they lacked the experience to recogn
 8. What habits can help students develop the judgment needed to recognize high-quality work?
 9. How might the widespread use of generative AI make it more difficult for beginners to learn what "good" looks like?
 10. If you were leading this team, what processes would you put in place to ensure that AI-generated output is evaluated critically rather than accepted at face value?
+
+### 20. The Visualization We Kept Putting Off
+
+A student team was developing a dashboard for a community partner that managed a fleet of trains. Early in the semester, the team showed charts, tables, and summary statistics describing maintenance records and train performance. The work was technically correct, but the instructor repeatedly suggested that the team create a custom visualization showing the data directly on a diagram of the train.
+
+The instructor explained several times that many users would find it easier to understand maintenance issues if they could see where they occurred on the train rather than searching through tables or charts. During meetings, the instructor drew examples on the screen, described possible approaches, and encouraged the students to ask questions.
+
+The students liked the idea but continued working on other tasks. Building charts and cleaning data felt familiar. Creating a custom visualization felt unfamiliar, difficult, and easy to postpone until later.
+
+As the semester progressed, the instructor continued asking about the visualization. The students reassured everyone that they planned to work on it. However, the idea remained in the "future work" category because nobody on the team felt confident implementing it.
+
+Only a few weeks before the final presentation, the team finally began exploring the visualization. To their surprise, it became one of the most valuable parts of the project. Users immediately understood information that had previously taken several minutes to explain. The team wished they had implemented it much earlier because it influenced several other design decisions.
+
+After the project ended, everyone agreed the visualization was important. The challenge was not disagreement. The challenge was recognizing the value of something before fully understanding how it would help.
+
+#### Discussion Questions
+
+1. Why might a team delay work that they believe is important?
+2. How can students recognize when they are avoiding a task because it is difficult or unfamiliar?
+3. What clues suggested the instructor considered this task more important than the students did?
+4. How can teams evaluate recommendations that they do not yet fully understand?
+5. What should students do when an instructor repeatedly highlights the same concern or opportunity?
+6. How can project plans ensure that high-risk or unfamiliar tasks are explored early?
+7. Have you ever postponed a task because it felt uncomfortable or hard to estimate?
+
+
+### 21. We Thought We Could Add It Later
+
+A student team was building a software tool for analyzing scientific data. Early in the project, the instructor recommended organizing the code as a package with a well-defined API. The instructor shared examples, explained that future students would need to use and maintain the code, and repeatedly encouraged the team to discuss the design before writing too much software.
+
+The students understood the individual words. They had heard of packages and APIs before. However, they did not fully understand why these concepts were important to the project. Since the current code was working, they focused on adding features and producing results.
+
+As the semester progressed, the code base became larger and more complicated. Different team members used different conventions, copied code between scripts, and created overlapping functionality. When new requirements appeared, simple changes often affected multiple files.
+
+Several weeks later, the team finally revisited the instructor's earlier recommendation. They discovered that creating a clear package structure and API was significantly harder after months of development than it would have been at the beginning of the project.
+
+The students were frustrated because they felt they had been making steady progress. The instructor was frustrated because the issue had been discussed many times. Looking back, the students realized they had mistaken familiarity with the terminology for understanding the purpose behind the recommendation.
+
+#### Discussion Questions
+
+1. What is the difference between recognizing a technical term and understanding why it matters?
+2. Why might students hesitate to ask questions about concepts they have heard before?
+3. How can a team determine whether they truly understand a recommendation?
+4. What signs indicate that a project may need additional structure before adding more features?
+5. What should students do when they repeatedly hear advice that they do not fully understand?
+6. How can instructors identify misunderstandings before they become project risks?
+7. Have you ever discovered that you understood a definition but not the deeper idea behind it?
+
+
+

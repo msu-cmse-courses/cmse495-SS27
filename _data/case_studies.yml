@@ -1,0 +1,33 @@
+case_studies:
+  '06':
+  - 06_data_not_available.md
+  - 06_jargon_leads_astray.md
+  - 06_meticulous_planning.md
+  - 06_micromanaged_and_misaligned.md
+  - 06_team_conflict.md
+  - 06_uneven_skills_uneven_progress.md
+  - 06_working_alone.md
+  09:
+  - 09_nda_delays_and_data_drought.md
+  - 09_the_visualization_we_kept_putting_off.md
+  '12':
+  - 12_missing_individual_deliverables.md
+  - 12_when_feedback_feels_like_rejection.md
+  '15':
+  - 15_not_enough_training_data.md
+  - 15_professionalism_means_different_things.md
+  '18':
+  - 18_data_overload.md
+  - 18_tool_or_platform_failure.md
+  '21':
+  - 21_we_thought_we_could_add_it_later.md
+  '24':
+  - 24_divergent_paths_model_selection.md
+  '27':
+  - 27_when_you_dont_know_what_good_looks_like.md
+  '30':
+  - 30_visit_from_the_ceo.md
+  '33':
+  - 33_best_accuracy.md
+  '36':
+  - 36_doing_the_job_assigned.md
